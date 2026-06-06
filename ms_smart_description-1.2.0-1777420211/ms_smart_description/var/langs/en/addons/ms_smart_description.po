@@ -1,0 +1,77 @@
+msgid ""
+msgstr "Project-Id-Version: tygh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: English\n"
+"Language: en_US\n"
+
+msgctxt "Addons::name::ms_smart_description"
+msgid "ContentGenius GPT"
+msgstr "ContentGenius GPT"
+
+msgctxt "Addons::description::ms_smart_description"
+msgid "Интеллектуальный помощник наполнения контентом магазина (генерация описания товаров и категорий)"
+msgstr "Intelligent assistant for filling store content (generation of product and category descriptions)"
+
+msgctxt "Languages::ms_smart_description.loading"
+msgid "Загрузка..."
+msgstr "Loading..."
+
+msgctxt "Languages::ms_smart_description.create_description"
+msgid "Загрузить описание"
+msgstr "Generate description"
+
+msgctxt "Languages::ms_smart_description.create_seo"
+msgid "Загрузить SEO"
+msgstr "Generate SEO"
+
+msgctxt "Languages::ms_smart_description.create_description_seo"
+msgid "Загрузить описание и SEO"
+msgstr "Generate description amd SEO"
+
+msgctxt "Languages::ms_smart_description.balance_requests"
+msgid "Осталось запросов"
+msgstr "Available requests"
+
+msgctxt "Languages::ms_smart_description.content_genius"
+msgid "MS: ContentGenius GPT"
+msgstr "MS: ContentGenius GPT"
+
+msgctxt "Languages::ms_smart_description.prompt.product.description"
+msgid "Привет! Составь текст для описание товаров. Мне нужно 500-1500 знаков. Ответ пришли в HTML разметке, без оболочки html. Мне не нужны заголовки для страницы и т.п. В тексте не используй кавычки. Текст мне нужен только для описания. Описание нужно вот к этому товару - "
+msgstr "Hello! Compose a product description text. I need 500-1500 characters. Send the response in HTML markup, without the HTML wrapper. I do not need page titles, etc. Do not use quotation marks in the text. I only need the text for the description. The description is needed for this product - "
+
+msgctxt "Languages::ms_smart_description.prompt.product.meta_title"
+msgid "Составить текст не более 60 символов для meta tag title к товару - "
+msgstr "Compose text no longer than 60 characters for the product meta tag title -"
+
+msgctxt "Languages::ms_smart_description.prompt.product.meta_description"
+msgid "Составить текст не более 160 символов для meta tag description к товару - "
+msgstr "Compose text no longer than 160 characters for the product meta tag description - "
+
+msgctxt "Languages::ms_smart_description.prompt.category.description"
+msgid "Привет! Составь SEO описание для категории. Мне нужно 2000-2500 знаков и 3 заголовка H2. Ответ пришли в HTML разметке, без оболочки html. Мне не нужны заголовки для страницы и т.п. В тексте не используй кавычки. Текст мне нужен только для описания. Название категории: [category_name]."
+msgstr "Hello! Compose an SEO description for a category. I need 2000-2500 characters and 3 H2 headings. Send the response in HTML markup, without the HTML wrapper. I do not need page titles, etc. Do not use quotation marks in the text. I only need the text for the description. Category name: [category_name]."
+
+msgctxt "Languages::ms_smart_description.prompt.category.meta_description"
+msgid "Привет! Мне нужно заполнить SEO Description для страницы категории. Не более 150-170 знаков. С призывом к действию. Вот название категории: [category_name]. Пришли ответ который я смогу сразу вставить в Description, без приветствия и лишних мета тегов. "
+msgstr "Hi! I need to fill in the SEO Description for a category page. No more than 150-170 characters. With a call to action. Here is the category name: [category_name]. Please send a response that I can insert directly into the Description, without any greetings or extra meta tags. "
+
+msgctxt "Languages::ms_smart_description.prompt.category.meta_title"
+msgid "Привет! Мне нужно заполнить SEO Title для страницы категории. Мне нужно 50-70 знаков для Title. С призывом к действию. Вот название категории: [category_name]. Пришли ответ который я смогу сразу вставить в Title, без приветствия и лишних мета тегов. "
+msgstr "Hello! I need to fill in the SEO Title for a category page. I need 50-70 characters for the title, with a call to action. Here is the category name: [category_name]. Please send a response that I can insert directly into the Title, without any greetings or extra meta tags."
+
+msgctxt "Languages::ms_smart_description.prompt.category.keywords_description"
+msgid "Вот по этим ключевым словам [keywords]. Они должны присутствовать в заголовках"
+msgstr "Here are the keywords [keywords]. They should be included in the headings"
+
+msgctxt "Languages::ms_smart_description.prompt.category.keywords_seo"
+msgid "В [field] должно быть 2-4 слова. Вот ключевые слова:[keywords]"
+msgstr "In [field] there should be 2-4 words. Here are the keywords: [keywords]."
+
+msgctxt "Languages::ms_smart_description.custom_prompt"
+msgid "Индивидуальный промпт"
+msgstr "Custom prompt"
+
+msgctxt "Languages::ms_smart_description.custom_prompt_desc"
+msgid "Введите здесь индивидуальную инструкцию для ИИ. Если поле заполнено, оно будет использовано вместо стандартного промпта для этого товара или категории."
+msgstr "Enter a custom instruction for the AI here. If this field is filled, it will be used instead of the standard prompt for this product or category."

@@ -1,0 +1,35 @@
+<?xml version="1.0"?>
+<addon scheme="3.0">
+    <id>ms_smart_description</id>
+    <version>1.2.0</version>
+    <default_language>ru</default_language>
+    <priority>4294967294</priority>
+    <status>active</status>
+    <has_icon>Y</has_icon>
+    <supplier>make shop</supplier>
+    <supplier_link>https://makeshop.pro/</supplier_link>
+<settings>
+    <sections>
+        <section id="general">
+            <items>
+                <item id="api_key">
+                    <name>API Ключ (OpenAI)</name>
+                    <type>input</type>
+                </item>
+                <item id="proxy_host">
+                    <name>Прокси сервер (IP:PORT)</name>
+                    <type>input</type>
+                </item>
+                <item id="proxy_auth">
+                    <name>Прокси Логин:Пароль (если есть)</name>
+                    <type>input</type>
+                </item>
+            </items>
+        </section>
+    </sections>
+</settings>
+
+    <functions>
+        <item for="install">fn_ms_smart_description_install</item>
+    </functions>
+<marketplace_product_id>4329</marketplace_product_id><marketplace_license_number>MP-8XTK-2JX0-B596-7189</marketplace_license_number></addon>
